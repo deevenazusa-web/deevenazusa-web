@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm deevenazusa-web 👋
 
-<!--
-**deevenazusa-web/deevenazusa-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+NOC engineer in First Level Troubleshooting (FLT),
+handling L0 and L1 support across 8 domains.
 
-Here are some ideas to get you started:
+## What I work with
+Network | Windows | Linux | Virtualization |
+Storage & Backup | Database | Middleware | Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- First-level troubleshooting of incidents
+- L0 and L1 support across all domains
+
+## Currently building
+- L1 troubleshooting runbooks
+- Linux and Windows health-check scripts
+
+## Contact
+[LinkedIn link] | [Email]
