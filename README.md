@@ -1,4 +1,4 @@
-# Hi, I'm deevenazusa-web 👋
+# Hi, I'm deeven kumar barre
 
 NOC engineer in First Level Troubleshooting (FLT),
 handling L0 and L1 support across 8 domains.
@@ -16,4 +16,4 @@ Storage & Backup | Database | Middleware | Tools
 - Linux and Windows health-check scripts
 
 ## Contact
-[LinkedIn link] | [Email]
+[LinkedIn link] | deevenazusa@gmail.com
